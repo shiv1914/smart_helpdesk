@@ -1,0 +1,12 @@
+{
+  "name": "smart_helpdesk",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w client & npm run dev -w server",
+    "install:all": "npm install -w client && npm install -w server"
+  }
+}
